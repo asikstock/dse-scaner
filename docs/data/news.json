@@ -72,33 +72,6 @@
     "link": "https://www.tbsnews.net/sports/sarfaraz-blames-another-batting-collapse-loss"
   },
   {
-    "date": "Sun, 06 Dec 26 13:49:22 +0600",
-    "symbol": "POLITICS-BUSINESS",
-    "title": "Invest Bangladesh opens portal for FDI incentive scheme",
-    "summary": "Invest Bangladesh has launched an online portal for a government scheme offering a 1.25 percent financial incentive to Bangladeshis who help attract new foreign direct investment (FDI) to the country.",
-    "source": "https://www.thedailystar.net/business/economy/rss.xml",
-    "source_name": "The Daily Star - Journalism without fear or favour",
-    "link": "https://www.thedailystar.net/business/news/invest-bangladesh-opens-portal-fdi-incentive-scheme-4353951"
-  },
-  {
-    "date": "Sun, 06 Dec 26 13:35:57 +0600",
-    "symbol": "POLITICS-BUSINESS",
-    "title": "Unpopular decisions may be needed to revive economy: finance minister",
-    "summary": "Finance and Planning Minister Amir Khosru Mahmud Chowdhury has warned that the government may have to take some unpopular decisions to revive the economy, stressing that macroeconomic stability must take priority overgrowth in the short term.",
-    "source": "https://www.thedailystar.net/business/economy/rss.xml",
-    "source_name": "The Daily Star - Journalism without fear or favour",
-    "link": "https://www.thedailystar.net/business/news/unpopular-decisions-may-be-needed-revive-economy-finance-minister-4353946"
-  },
-  {
-    "date": "Sun, 06 Dec 26 00:00:00 +0600",
-    "symbol": "EBL",
-    "title": "EBL promotes digital payments in Ctg",
-    "summary": "Eastern Bank PLC (EBL) has organised a programme, titled ‘Cashless Chattogram’, at the port city to accelerate the adoption of digital payments and promote a more efficient, transparent and inclusive economy.",
-    "source": "https://www.thedailystar.net/business/economy/rss.xml",
-    "source_name": "The Daily Star - Journalism without fear or favour",
-    "link": "https://www.thedailystar.net/business/economy/news/ebl-promotes-digital-payments-ctg-4353726"
-  },
-  {
     "date": "Sun, 06 Dec 2026 19:33:31 +0600",
     "symbol": "POLITICS-BUSINESS",
     "title": "‘বাবরি’ নয়, বিজেপির আপত্তিতে বদলে যাচ্ছে মুর্শিদাবাদের সেই মসজিদের নাম",
@@ -214,5 +187,32 @@
     "source": "https://businessbarta.net/tag/%E0%A6%B6%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0/feed/",
     "source_name": "শেয়ারবাজার – Business Barta",
     "link": "https://businessbarta.net/%e0%a6%a6%e0%a7%81%e0%a6%87-%e0%a6%8f%e0%a6%b8%e0%a6%8f%e0%a6%ae%e0%a6%87-%e0%a6%95%e0%a7%8b%e0%a6%ae%e0%a7%8d%e0%a6%aa%e0%a6%be%e0%a6%a8%e0%a6%bf%e0%a6%b0-%e0%a7%a7%e0%a7%ad-%e0%a6%95%e0%a7%8b/"
+  },
+  {
+    "date": "Mon, 07 Dec 26 00:00:00 +0600",
+    "symbol": "BANKASIA",
+    "title": "Bank Asia brings NPLs down to 7% through borrower revival",
+    "summary": "Bank Asia PLC has brought its non-performing loans (NPLs) down to around 7 percent of its portfolio from a peak of 11 percent in 2024, and the ratio is expected to fall further by the end of December, said Managing Director Sohail Reza Khaled Hussain.",
+    "source": "https://www.thedailystar.net/business/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/organisation-news/news/bank-asia-brings-npls-down-7-through-borrower-revival-4354356"
+  },
+  {
+    "date": "Mon, 07 Dec 26 00:00:00 +0600",
+    "symbol": "BANKASIA",
+    "title": "Bank Asia to offer home loans to Finlay apartment buyers",
+    "summary": "Bank Asia PLC has signed a strategic memorandum of understanding (MoU) with Finlay Properties Limited to provide convenient, attractive and accessible home loan solutions for apartment buyers across the real estate company’s projects.",
+    "source": "https://www.thedailystar.net/business/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/organisation-news/news/bank-asia-offer-home-loans-finlay-apartment-buyers-4354311"
+  },
+  {
+    "date": "Mon, 07 Dec 26 00:00:00 +0600",
+    "symbol": "POLITICS-BUSINESS",
+    "title": "Invest Bangladesh opens portal for FDI incentive scheme",
+    "summary": "Invest Bangladesh has launched an online portal for a government scheme offering a 1.25 percent financial incentive to Bangladeshis who help attract new foreign direct investment (FDI) to the country.",
+    "source": "https://www.thedailystar.net/business/economy/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/economy/news/invest-bangladesh-opens-portal-fdi-incentive-scheme-4354281"
   }
 ]
