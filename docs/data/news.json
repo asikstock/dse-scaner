@@ -18,24 +18,6 @@
     "link": "https://mastarybd.com/%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%b8%e0%a6%87%e0%a6%b0-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a7%e0%a6%be%e0%a6%a8-%e0%a6%b8%e0%a7%82%e0%a6%9a%e0%a6%95-%e0%a7%a9%e0%a7%ae-%e0%a6%aa%e0%a7%9f%e0%a7%87/"
   },
   {
-    "date": "Wed, 16 Dec 26 13:04:30 +0600",
-    "symbol": "POLITICS-BUSINESS",
-    "title": "Bangladesh needs faster carbon market rollout: environment minister",
-    "summary": "The minister also recommended a dedicated facility to help turn project concepts into investment-ready proposals",
-    "source": "https://www.thedailystar.net/business/economy/rss.xml",
-    "source_name": "The Daily Star - Journalism without fear or favour",
-    "link": "https://www.thedailystar.net/business/news/bangladesh-needs-faster-carbon-market-rollout-environment-minister-4362351"
-  },
-  {
-    "date": "Wed, 16 Dec 26 00:00:00 +0600",
-    "symbol": "MARKET",
-    "title": "DSE postpones launch of same-day share trading system",
-    "summary": "The Dhaka Stock Exchange (DSE) has postponed the launch of its scrip netting system, which allows investors to buy and sell the same stock within a single trading day.",
-    "source": "https://www.thedailystar.net/business/economy/rss.xml",
-    "source_name": "The Daily Star - Journalism without fear or favour",
-    "link": "https://www.thedailystar.net/business/economy/news/dse-postpones-launch-same-day-share-trading-system-4362001"
-  },
-  {
     "date": "Wed, 16 Dec 2026 07:19:22 +0000",
     "symbol": "MARKET",
     "title": "ডিএসইতে ২৭ ডিসেম্বর থেকে চালু হচ্ছে স্ক্রিপ নেটিং",
@@ -142,6 +124,42 @@
     "source": "https://businessbarta.net/tag/%E0%A6%B6%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0/feed/",
     "source_name": "শেয়ারবাজার – Business Barta",
     "link": "https://businessbarta.net/%e0%a7%aa-%e0%a6%9c%e0%a6%be%e0%a6%a8%e0%a7%81%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a6%b6%e0%a7%87%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%b0%e0%a6%ac/"
+  },
+  {
+    "date": "Thu, 17 Dec 26 00:00:00 +0600",
+    "symbol": "BRACBANK",
+    "title": "BRAC Bank partners with Electro Mart to provide distributor financing",
+    "summary": "BRAC Bank PLC has signed a partnership agreement with Electro Mart Group to provide working capital financing to the group’s distributors, helping them meet day-to-day operational expenses and expand their businesses.",
+    "source": "https://www.thedailystar.net/business/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/organisation-news/news/brac-bank-partners-electro-mart-provide-distributor-financing-4362796"
+  },
+  {
+    "date": "Thu, 17 Dec 26 00:00:00 +0600",
+    "symbol": "DHAKABANK",
+    "title": "Dhaka Bank wins Visa award for co-branded cards",
+    "summary": "Dhaka Bank has won the “Excellence in Co-Brand Cards” award at the Visa Leadership Conclave 2026 in recognition of its efforts to expand its co-branded card business.",
+    "source": "https://www.thedailystar.net/business/economy/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/organisation-news/news/dhaka-bank-wins-visa-award-co-branded-cards-4362791"
+  },
+  {
+    "date": "Thu, 17 Dec 26 00:00:00 +0600",
+    "symbol": "MERCANBANK",
+    "title": "Mercantile Bank celebrates 500th board meeting",
+    "summary": "Mercantile Bank PLC held its 500th board of directors meeting on December 9, 2026, at its head office in Dhaka, marking a major institutional milestone",
+    "source": "https://www.thedailystar.net/business/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/organisation-news/news/mercantile-bank-celebrates-500th-board-meeting-4362786"
+  },
+  {
+    "date": "Thu, 17 Dec 26 00:00:00 +0600",
+    "symbol": "PUBALIBANK",
+    "title": "Pubali Bank wins three Mastercard Excellence awards",
+    "summary": "Pubali Bank PLC has won three awards in different categories at the eighth edition of the Mastercard Excellence Awards 2026, held at Radisson Blu Water Garden Hotel in Dhaka.",
+    "source": "https://www.thedailystar.net/business/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/organisation-news/news/pubali-bank-wins-three-mastercard-excellence-awards-4362781"
   },
   {
     "date": "Thu, 01 Oct 2026 11:40:52 +0000",
