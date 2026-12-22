@@ -1,5 +1,41 @@
 [
   {
+    "date": "Wed, 25 Jan 2017 07:24:32 +0000",
+    "symbol": "MARKET",
+    "title": "ডিএসইর প্রধান সূচক ৩৮ পয়েন্ট বৃদ্ধি",
+    "summary": "মাস্টারি বিডি ডটকম ঢাকা । ২৫ জানুয়ারি ২০১৭ । ১২ মাঘ ১৪২৩ সপ্তাহের তৃতীয় কার্যদিবসেও দেশের প্রধান পুঁজিবাজার ঢাকা স্টক এক্সচেঞ্জে (ডিএসই) সূচকের উর্ধ্বমূখী প্রবণতার মধ্যে দিয়ে লেনদেন শুরু হয়। দিনশেষে ডিএসইর প্রধান সূচক ডিএসইক্স আগের কার্যদিবসের তুলনায় ৩৮ পয়েন্ট বেড়েছে। তবে লেনদেন কিছুটা কমেছে। বাজার পর্যালোচনায় দেখা যায়, ডিএসইক্স আগের কার্যদিবসের চেয়ে ৩৮.৪৫ পয়েন্ট &#8230;",
+    "source": "https://mastarybd.com/tag/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8-%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%95/feed/",
+    "source_name": "প্রধান সূচক – মাস্টারি সংবাদ",
+    "link": "https://mastarybd.com/%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%b8%e0%a6%87%e0%a6%b0-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a7%e0%a6%be%e0%a6%a8-%e0%a6%b8%e0%a7%82%e0%a6%9a%e0%a6%95-%e0%a7%a9%e0%a7%ae-%e0%a6%aa%e0%a7%9f%e0%a7%87/"
+  },
+  {
+    "date": "Wed, 23 Dec 26 00:00:00 +0600",
+    "symbol": "MARKET",
+    "title": "DSE targets $200b market capitalisation by 2031",
+    "summary": "The Dhaka Stock Exchange (DSE) aims to increase the country’s equity market capitalisation from the current $27 billion to $200 billion by 2031 as part of a five-year plan to expand the market and attract more investors.",
+    "source": "https://www.thedailystar.net/business/economy/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/economy/news/dse-targets-200b-market-capitalisation-2031-4367356"
+  },
+  {
+    "date": "Wed, 23 Dec 26 00:00:00 +0600",
+    "symbol": "POLITICS-BUSINESS",
+    "title": "BB lets merchant banks transact through NITAs",
+    "summary": "The Bangladesh Bank (BB) has allowed locally licensed merchant banks to conduct investment-related transactions through Non-Resident Investor’s Taka Accounts (NITAs) to facilitate foreign investment and strengthen the country’s capital market.",
+    "source": "https://www.thedailystar.net/business/economy/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/economy/news/bb-lets-merchant-banks-transact-through-nitas-4367341"
+  },
+  {
+    "date": "Wed, 23 Dec 26 00:00:00 +0600",
+    "symbol": "POLITICS-BUSINESS",
+    "title": "Muktadir looks to tap African, European markets through Morocco",
+    "summary": "Bangladesh has emphasised strengthening trade and investment cooperation with Morocco to expand its exports to African and European markets, Commerce Minister Khandakar Abdul Muktadir said yesterday.",
+    "source": "https://www.thedailystar.net/business/economy/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/economy/news/muktadir-looks-tap-african-european-markets-through-morocco-4367251"
+  },
+  {
     "date": "Wed, 11 Nov 2026 13:49:11 +0000",
     "symbol": "MARKET",
     "title": "শেয়ারবাজারে সচল হচ্ছে ছায়েদুর, হিরুর জব্দ ৯৩ বিও হিসাব",
@@ -16,51 +52,6 @@
     "source": "https://businessbarta.net/tag/%E0%A6%B6%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0/feed/",
     "source_name": "শেয়ারবাজার – Business Barta",
     "link": "https://businessbarta.net/%e0%a6%86%e0%a6%97%e0%a7%87%e0%a6%b0-%e0%a6%a6%e0%a7%81%e0%a6%87-%e0%a6%ac%e0%a6%9b%e0%a6%b0%e0%a7%87%e0%a6%b0-%e0%a6%95%e0%a6%b0-%e0%a6%86%e0%a6%af%e0%a6%bc%e0%a7%87-%e0%a6%ac%e0%a6%be%e0%a6%a1/"
-  },
-  {
-    "date": "Tue, 22 Dec 26 22:13:13 +0600",
-    "symbol": "MARKET",
-    "title": "Salim Barkat new DSE chairman as Mominul Islam steps down",
-    "summary": "The election took place in a board meeting of the Dhaka bourse",
-    "source": "https://www.thedailystar.net/business/economy/rss.xml",
-    "source_name": "The Daily Star - Journalism without fear or favour",
-    "link": "https://www.thedailystar.net/business/news/salim-barkat-new-dse-chairman-mominul-islam-steps-down-4367206"
-  },
-  {
-    "date": "Tue, 22 Dec 26 19:58:25 +0600",
-    "symbol": "MARKET",
-    "title": "DSE targets $200 billion market capitalisation by 2031",
-    "summary": "The target is part of the DSE's strategic plan for 2026-2031",
-    "source": "https://www.thedailystar.net/business/economy/rss.xml",
-    "source_name": "The Daily Star - Journalism without fear or favour",
-    "link": "https://www.thedailystar.net/business/news/dse-targets-200-billion-market-capitalisation-2031-4367121"
-  },
-  {
-    "date": "Tue, 22 Dec 26 18:44:27 +0600",
-    "symbol": "DUTCHBANGL",
-    "title": "Cyberattacks hit 12 banks, one non-bank and an MFS: Bangladesh Bank",
-    "summary": "The banks are Citizens, Janata (UAE), Padma, Agrani, NRB, Islami Bank Bangladesh, Bangladesh Development Bank, ONE, Dutch-Bangla, Sonali, Krishi and Prime. The affected NBFI is Meridian Finance &amp; Investment, while the MFS provider is Nagad",
-    "source": "https://www.thedailystar.net/business/economy/rss.xml",
-    "source_name": "The Daily Star - Journalism without fear or favour",
-    "link": "https://www.thedailystar.net/business/news/cyberattacks-hit-12-banks-one-non-bank-and-mfs-bangladesh-bank-4367051"
-  },
-  {
-    "date": "Tue, 22 Dec 26 18:44:27 +0600",
-    "symbol": "ISLAMIBANK",
-    "title": "Cyberattacks hit 12 banks, one non-bank and an MFS: Bangladesh Bank",
-    "summary": "The banks are Citizens, Janata (UAE), Padma, Agrani, NRB, Islami Bank Bangladesh, Bangladesh Development Bank, ONE, Dutch-Bangla, Sonali, Krishi and Prime. The affected NBFI is Meridian Finance &amp; Investment, while the MFS provider is Nagad",
-    "source": "https://www.thedailystar.net/business/economy/rss.xml",
-    "source_name": "The Daily Star - Journalism without fear or favour",
-    "link": "https://www.thedailystar.net/business/news/cyberattacks-hit-12-banks-one-non-bank-and-mfs-bangladesh-bank-4367051"
-  },
-  {
-    "date": "Tue, 22 Dec 26 12:53:50 +0600",
-    "symbol": "POLITICS-BUSINESS",
-    "title": "Government taking extra precautions against cyberattacks: finance minister",
-    "summary": "He also said the government would issue a detailed statement on the situation later today",
-    "source": "https://www.thedailystar.net/business/economy/rss.xml",
-    "source_name": "The Daily Star - Journalism without fear or favour",
-    "link": "https://www.thedailystar.net/business/news/government-taking-extra-precautions-against-cyberattacks-finance-minister-4366831"
   },
   {
     "date": "Tue, 22 Dec 2026 14:19:32 +0000",
