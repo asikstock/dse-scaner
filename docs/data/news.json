@@ -36,24 +36,6 @@
     "link": "https://businessbarta.net/%e0%a6%b8%e0%a7%8d%e0%a6%95%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%b0-%e0%a6%ab%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%ae%e0%a6%be%e0%a6%b0-%e0%a7%a9%e0%a7%ae-%e0%a6%95%e0%a7%8b%e0%a6%9f%e0%a6%bf-%e0%a7%a9/"
   },
   {
-    "date": "Thu, 24 Dec 26 17:28:35 +0600",
-    "symbol": "MARKET",
-    "title": "BSEC chief Masud granted senior secretary status",
-    "summary": "In last June, he was appointed chairman of the stock market regulator",
-    "source": "https://www.thedailystar.net/business/rss.xml",
-    "source_name": "The Daily Star - Journalism without fear or favour",
-    "link": "https://www.thedailystar.net/business/news/bsec-chief-masud-granted-senior-secretary-status-4368651"
-  },
-  {
-    "date": "Thu, 24 Dec 26 00:00:00 +0600",
-    "symbol": "POLITICS-BUSINESS",
-    "title": "Dhaka int’l trade fair should not be a mere annual routine",
-    "summary": "Commerce Minister Khandakar Abdul Muktadir yesterday urged organisers of the 31st Dhaka International Trade Fair (DITF) not to treat the annual event as a mere formality, saying visitor satisfaction would be the key measure of its success.",
-    "source": "https://www.thedailystar.net/business/economy/rss.xml",
-    "source_name": "The Daily Star - Journalism without fear or favour",
-    "link": "https://www.thedailystar.net/business/economy/news/dhaka-intl-trade-fair-should-not-be-mere-annual-routine-4368186"
-  },
-  {
     "date": "Thu, 24 Dec 2026 14:43:46 +0000",
     "symbol": "EXIMBANK",
     "title": "সিটি গ্রুপকে ১৬০০ কোটি ঋণ দিচ্ছে সম্মিলিত ইসলামী ব্যাংক",
@@ -187,5 +169,23 @@
     "source": "https://businessbarta.net/tag/%E0%A6%B6%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0/feed/",
     "source_name": "শেয়ারবাজার – Business Barta",
     "link": "https://businessbarta.net/%e0%a6%a6%e0%a7%81%e0%a6%87-%e0%a6%8f%e0%a6%b8%e0%a6%8f%e0%a6%ae%e0%a6%87-%e0%a6%95%e0%a7%8b%e0%a6%ae%e0%a7%8d%e0%a6%aa%e0%a6%be%e0%a6%a8%e0%a6%bf%e0%a6%b0-%e0%a7%a7%e0%a7%ad-%e0%a6%95%e0%a7%8b/"
+  },
+  {
+    "date": "Fri, 25 Dec 26 00:00:00 +0600",
+    "symbol": "MARKET",
+    "title": "BSEC approves gold, silver, palm oil for commodity futures trading",
+    "summary": "The Bangladesh Securities and Exchange Commission (BSEC) has approved gold, silver and crude palm oil (CPO) as the initial underlying commodities for cash-settled futures trading on the country’s first commodity exchange.",
+    "source": "https://www.thedailystar.net/business/economy/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/economy/news/bsec-approves-gold-silver-palm-oil-commodity-futures-trading-4369061"
+  },
+  {
+    "date": "Fri, 25 Dec 26 00:00:00 +0600",
+    "symbol": "BRACBANK",
+    "title": "BRAC Bank wins remittance award for third consecutive year",
+    "summary": "BRAC Bank has won the Remittance Award from the Ministry of Expatriates’ Welfare and Overseas Employment for the third consecutive year, in recognition of its contribution to increasing remittance inflows through formal banking channels.",
+    "source": "https://www.thedailystar.net/business/economy/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/economy/news/brac-bank-wins-remittance-award-third-consecutive-year-4369046"
   }
 ]
