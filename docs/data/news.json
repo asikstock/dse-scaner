@@ -28,6 +28,60 @@
   },
   {
     "date": "Tue, 29 Dec 26 00:00:00 +0600",
+    "symbol": "CITYBANK",
+    "title": "City Bank, Friendship partner to bring healthcare to remote char communities",
+    "summary": "City Bank has signed a partnership agreement with Friendship to support a floating hospital named “City Bank Friendship Hospital”.",
+    "source": "https://www.thedailystar.net/business/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/organisation-news/news/city-bank-friendship-partner-bring-healthcare-remote-char-communities-4372366"
+  },
+  {
+    "date": "Tue, 29 Dec 26 00:00:00 +0600",
+    "symbol": "ACI",
+    "title": "ACI declares 20% dividend",
+    "summary": "Advanced Chemical Industries (ACI) PLC has declared a 20 percent dividend, including a 15 percent cash dividend, for the year that ended on June 30, 2026.",
+    "source": "https://www.thedailystar.net/business/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/organisation-news/news/aci-declares-20-dividend-4372361"
+  },
+  {
+    "date": "Tue, 29 Dec 26 00:00:00 +0600",
+    "symbol": "ISLAMIBANK",
+    "title": "Shahjalal Islami Bank opens 145th branch in Kuril",
+    "summary": "Shahjalal Islami Bank PLC has opened its 145th branch, North Baridhara Branch, in the capital’s Kuril to expand access to modern Shariah-based banking services.",
+    "source": "https://www.thedailystar.net/business/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/organisation-news/news/shahjalal-islami-bank-opens-145th-branch-kuril-4372356"
+  },
+  {
+    "date": "Tue, 29 Dec 26 00:00:00 +0600",
+    "symbol": "POLITICS-BUSINESS",
+    "title": "India slaps anti-subsidy duties on Bangladeshi jute goods",
+    "summary": "India has imposed countervailing, or anti-subsidy, duties on jute goods imported from Bangladesh and Nepal for five years, according to a notification issued by its Department of Revenue on Saturday.",
+    "source": "https://www.thedailystar.net/business/economy/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/economy/news/india-slaps-anti-subsidy-duties-bangladeshi-jute-goods-4372346"
+  },
+  {
+    "date": "Tue, 29 Dec 26 00:00:00 +0600",
+    "symbol": "PRIMEBANK",
+    "title": "Prime Bank unveils integrated sustainability report",
+    "summary": "Prime Bank PLC has unveiled its “Integrated Sustainability Report 2025”, reaffirming the bank’s commitment to transparent governance, climate accountability and responsible banking.",
+    "source": "https://www.thedailystar.net/business/economy/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/economy/news/prime-bank-unveils-integrated-sustainability-report-4372311"
+  },
+  {
+    "date": "Tue, 29 Dec 26 00:00:00 +0600",
+    "symbol": "MARKET",
+    "title": "Regulator clears 2 IPOs, ending 30-month drought",
+    "summary": "The Bangladesh Securities and Exchange Commission (BSEC) yesterday approved initial public offerings (IPOs) by Confidence Power and Energy PLC and Alliance Finance PLC, together worth Tk 434.65 crore, the first in around two and a half years.",
+    "source": "https://www.thedailystar.net/business/economy/rss.xml",
+    "source_name": "The Daily Star - Journalism without fear or favour",
+    "link": "https://www.thedailystar.net/business/economy/news/regulator-clears-2-ipos-ending-30-month-drought-4372306"
+  },
+  {
+    "date": "Tue, 29 Dec 26 00:00:00 +0600",
     "symbol": "MARKET",
     "title": "Year of repair begins to show results in stock market",
     "summary": "The Bangladesh Securities and Exchange Commission (BSEC) yesterday approved initial public offerings (IPOs) by Confidence Power and Energy PLC and Alliance Finance PLC, together worth Tk 434.65 crore, the first in around two and a half years.",
@@ -88,15 +142,6 @@
     "source": "https://businessbarta.net/tag/%E0%A6%B6%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0/feed/",
     "source_name": "শেয়ারবাজার – Business Barta",
     "link": "https://businessbarta.net/%e0%a6%a6%e0%a7%81%e0%a6%87-%e0%a6%8f%e0%a6%b8%e0%a6%8f%e0%a6%ae%e0%a6%87-%e0%a6%95%e0%a7%8b%e0%a6%ae%e0%a7%8d%e0%a6%aa%e0%a6%be%e0%a6%a8%e0%a6%bf%e0%a6%b0-%e0%a7%a7%e0%a7%ad-%e0%a6%95%e0%a7%8b/"
-  },
-  {
-    "date": "Mon, 28 Dec 26 20:39:15 +0600",
-    "symbol": "POLITICS-BUSINESS",
-    "title": "India slaps anti-subsidy duties on Bangladeshi jute goods",
-    "summary": "India has imposed countervailing, or anti-subsidy, duties on jute goods imported from Bangladesh and Nepal for five years, according to a notification issued by its Department of Revenue on Saturday.",
-    "source": "https://www.thedailystar.net/business/economy/rss.xml",
-    "source_name": "The Daily Star - Journalism without fear or favour",
-    "link": "https://www.thedailystar.net/business/news/india-slaps-anti-subsidy-duties-bangladeshi-jute-goods-4372041"
   },
   {
     "date": "Mon, 28 Dec 2026 17:52:12 +0000",
